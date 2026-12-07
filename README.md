@@ -72,7 +72,7 @@ Beyond (formerly Beyond Pricing) is a revenue management platform for short-term
 
 Everything profiled for Beyond Pricing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/beyond-pricing/](https://apis.io/providers/beyond-pricing/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (9)
 
 - [Beyond Pricing Accounts API](https://apis.io/apis/beyond-pricing/beyond-pricing-accounts-api/) — The Accounts API from Beyond Pricing — 3 operation(s) for accounts.
 - [Beyond Pricing Compsets API](https://apis.io/apis/beyond-pricing/beyond-pricing-compsets-api/) — The Compsets API from Beyond Pricing — 2 operation(s) for compsets.
@@ -82,6 +82,7 @@ Everything profiled for Beyond Pricing is published on APIs.io rather than in th
 - [Beyond Pricing Users API](https://apis.io/apis/beyond-pricing/beyond-pricing-users-api/) — The Users API from Beyond Pricing — 3 operation(s) for users.
 - [Beyond Pricing Webhooks API](https://apis.io/apis/beyond-pricing/beyond-pricing-webhooks-api/) — The Webhooks API from Beyond Pricing — 0 operation(s) for webhooks.
 - [Beyond Pricing O Auth2 API](https://apis.io/apis/beyond-pricing/beyond-pricing-oauth2-api/) — The OAuth2 API from Beyond Pricing — 1 operation(s) for oauth2.
+- [Beyond Pricing Reservations API](https://apis.io/apis/beyond-pricing/beyond-pricing-reservations-api/) — The Reservations API from Beyond Pricing — 1 operation(s) for reservations.
 
 ### Published properties
 
@@ -105,6 +106,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Beyond Pricing Agentic Access](https://apis.io/agentic-access/beyond-pricing/beyond-pricing-agentic-access/)
 
+#### JSON Schema (27)
+
+The data models the API reads and writes.
+
+- [AccountCreateRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-account-create-request/)
+- [AccountResponse](https://apis.io/schemas/beyond-pricing/beyond-pricing-account-response/)
+- [CompsetResponse](https://apis.io/schemas/beyond-pricing/beyond-pricing-compset-response/)
+- [ListingActivationResponse](https://apis.io/schemas/beyond-pricing/beyond-pricing-listing-activation-response/)
+- [PaginatedAccountList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-account-list/)
+- [PaginatedCalendarEntryList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-calendar-entry-list/)
+- [PaginatedCompsetSummaryList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-compset-summary-list/)
+- [PaginatedListingChangeList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-listing-change-list/)
+- [PaginatedListingList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-listing-list/)
+- [PaginatedMarketInsightsList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-market-insights-list/)
+- [PaginatedRecommendationList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-recommendation-list/)
+- [PaginatedReservationList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-reservation-list/)
+- [PaginatedUserCredentialList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-user-credential-list/)
+- [PaginatedUserList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-user-list/)
+- [PaginatedWebhookEventList](https://apis.io/schemas/beyond-pricing/beyond-pricing-paginated-webhook-event-list/)
+- [PatchedCheckinCheckoutDaysCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-checkin-checkout-days-customization-request/)
+- [PatchedGapPriceAdjustmentsCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-gap-price-adjustments-customization-request/)
+- [PatchedListingActivationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-listing-activation-request/)
+- [PatchedMinMaxPricesCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-min-max-prices-customization-request/)
+- [PatchedMinStaysCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-min-stays-customization-request/)
+- [PatchedOccupancyBasedPricingCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-occupancy-based-pricing-customization-request/)
+- [PatchedTimeBasedAdjustmentsCustomizationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-time-based-adjustments-customization-request/)
+- [PatchedWebhookConfigurationRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-patched-webhook-configuration-request/)
+- [UserRequest](https://apis.io/schemas/beyond-pricing/beyond-pricing-user-request/)
+- [UserResponse](https://apis.io/schemas/beyond-pricing/beyond-pricing-user-response/)
+- …and 2 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Beyond Pricing Context](https://apis.io/jsonld/beyond-pricing/beyond-pricing-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -117,11 +155,26 @@ Postman and Open Collection request collections.
 - [Beyond Pricing Public Accounts OAuth2 API](https://apis.io/collections/beyond-pricing/open-beyond-pricing-oauth2-api/)
 - [Beyond Pricing Public Accounts Users API](https://apis.io/collections/beyond-pricing/open-beyond-pricing-users-api/)
 
-#### Overlays (1)
+#### Overlays (10)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Beyond Pricing Accounts Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-accounts-api-phrasing-overlay/)
+- [Beyond Pricing Compsets Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-compsets-api-phrasing-overlay/)
+- [Beyond Pricing Customizations Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-customizations-api-phrasing-overlay/)
+- [Beyond Pricing Insights Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-insights-api-phrasing-overlay/)
+- [Beyond Pricing Listings Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-listings-api-phrasing-overlay/)
+- [Beyond Pricing Oauth2 Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-oauth2-api-phrasing-overlay/)
 - [Beyond Pricing Openapi Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-openapi-overlay/)
+- [Beyond Pricing Reservations Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-reservations-api-phrasing-overlay/)
+- [Beyond Pricing Users Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-users-api-phrasing-overlay/)
+- [Beyond Pricing Webhooks Api Phrasing Overlay](https://apis.io/overlays/beyond-pricing/beyond-pricing-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Beyond Pricing API Rules](https://apis.io/rules/beyond-pricing/beyond-pricing-rules/)
 
 #### Security (2)
 
@@ -135,6 +188,19 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Beyond Pricing Scopes](https://apis.io/scopes/beyond-pricing/beyond-pricing-scopes/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Beyond Pricing Plans Pricing](https://apis.io/plans/beyond-pricing/beyond-pricing-plans-pricing/)
+- [Beyond Pricing Price Estimates](https://apis.io/plans/beyond-pricing/beyond-pricing-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Beyond Pricing Finops](https://apis.io/finops/beyond-pricing/beyond-pricing-finops/)
 
 ## Where to find this API
 
@@ -151,6 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://beyondpricing.com/blog)
 - [Terms of service](https://www.beyondpricing.com/legal/terms-of-service-2025)
 - [Privacy policy](https://www.beyondpricing.com/legal/privacy)
+- [GitHub](https://github.com/beyondpricing)
 
 ## API Evangelist rating
 
