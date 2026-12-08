@@ -196,6 +196,12 @@ Published plans, tiers and prices.
 - [Beyond Pricing Plans Pricing](https://apis.io/plans/beyond-pricing/beyond-pricing-plans-pricing/)
 - [Beyond Pricing Price Estimates](https://apis.io/plans/beyond-pricing/beyond-pricing-price-estimates/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Beyond Pricing Rate Limits](https://apis.io/rate-limits/beyond-pricing/beyond-pricing-rate-limits/)
+
 #### FinOps (1)
 
 What the API costs to run, by operation.
@@ -221,18 +227,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 55.8 |
-| Contract governance | 4.5 |
-| Operational transparency | 31.6 |
+| Contract quality | 60.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 38.2 |
+| Access clarity | 72.3 |
 
-**Agent readiness 47.1** — agent-ready (gated down from agent-native)
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -245,7 +251,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -257,8 +263,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/beyond-pricing/](https://apis.io/providers/beyond-pricing/).
 
